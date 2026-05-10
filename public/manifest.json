@@ -1,0 +1,22 @@
+{
+  "name": "直播搭子",
+  "short_name": "直播搭子",
+  "description": "AI智能直播辅助工具 - 新人主播必备",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#ff6034",
+  "background_color": "#f7f8fa",
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
